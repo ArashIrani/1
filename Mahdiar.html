@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fa" dir="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untitled</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Geeza Pro', 'Tahoma', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      line-height: 1.7;
+      color: #1e1e1e;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background: #ffffff;
+    }
+    :dir(rtl) { letter-spacing: 0; }
+    bdi { unicode-bidi: isolate; }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 24px;
+      margin-bottom: 16px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #1a1a1a;
+    }
+    h1 { font-size: 2em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; }
+    h2 { font-size: 1.5em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; }
+    h3 { font-size: 1.25em; }
+    h4 { font-size: 1em; }
+    p { margin-bottom: 16px; }
+    a { color: #0969da; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      direction: ltr;
+      unicode-bidi: isolate;
+      background-color: rgba(175, 184, 193, 0.2);
+      padding: 0.2em 0.4em;
+      border-radius: 6px;
+      font-size: 85%;
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    pre {
+      direction: ltr;
+      text-align: left;
+      background-color: #f6f8fa;
+      border-radius: 6px;
+      padding: 16px;
+      overflow: auto;
+      margin-bottom: 16px;
+    }
+    pre code {
+      background-color: transparent;
+      padding: 0;
+      font-size: 100%;
+    }
+    blockquote {
+      border-inline-start: 4px solid #d0d7de;
+      padding-inline-start: 16px;
+      color: #656d76;
+      margin-bottom: 16px;
+    }
+    ul, ol { margin-bottom: 16px; padding-inline-start: 2em; }
+    li { margin-bottom: 4px; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 16px;
+    }
+    table th, table td {
+      border: 1px solid #d0d7de;
+      padding: 6px 13px;
+      text-align: start;
+    }
+    table th {
+      background-color: #f6f8fa;
+      font-weight: 600;
+    }
+    hr {
+      height: 0.25em;
+      padding: 0;
+      margin: 24px 0;
+      background-color: #d0d7de;
+      border: 0;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    input[type="checkbox"] {
+      margin-inline-end: 0.5em;
+    }
+    mark {
+      background-color: rgba(250, 204, 21, 0.35);
+      padding: 0.05em 0.2em;
+      border-radius: 3px;
+    }
+    @media print {
+      body { padding: 0; max-width: none; }
+      @page { margin: 18mm; }
+    }
+  </style>
+</head>
+<body dir="rtl">
+  <h1 id="گزارش-ممیزی-مهدیار-تراز" dir="auto">گزارش ممیزی — «مهدیار تراز»</h1>
+<h2 id="۰-نتیجه-فوری-ممیزی-انجام‌نشد-و-دلیل-آن" dir="auto">۰. نتیجهٔ فوری: ممیزی انجام‌نشد و دلیل آن</h2>
+<p dir="auto">امکان اجرای این ممیزی در این نشست <strong>وجود ندارد</strong>، و به‌جای ساختن یک گزارش حدسی، وضعیت واقعی را گزارش می‌کنم.</p>
+<p dir="auto"><strong>محدودیت فنی واقعی:</strong> تنها ابزارهای در دسترس من در این نشست دو مورد است:</p>
+<div class="table-wrap" dir="rtl"><table dir="rtl"><thead><tr>
+<th dir="auto">ابزار</th>
+<th dir="auto">وضعیت در این نشست</th>
+</tr>
+</thead><tbody><tr>
+<td dir="auto"><code dir="ltr">web_fetch</code> (واکشی HTTP)</td>
+<td dir="auto">فعال</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">web_search</code> (جست‌وجوی وب)</td>
+<td dir="auto"><strong>خراب — <code dir="ltr">HTTP 404</code></strong> روی endpoint <code dir="ltr">https://discovery-api.intern-ai.org.cn/v1/tools/search</code></td>
+</tr>
+<tr>
+<td dir="auto">خواندن فایل / پوسته / ترمینال / گیت</td>
+<td dir="auto"><strong>در دسترس نیست</strong></td>
+</tr>
+</tbody></table></div>
+<p dir="auto">یعنی هیچ مسیری برای دیدن ساختار پوشه‌ها، <code dir="ltr">package.json</code>، اسکیما، کدها یا اجرای تست‌ها ندارم. طبق دستور شما «از حدس زدن خودداری کن»، بنابراین هیچ ادعایی دربارهٔ معماری، نسخه‌ها، APIها، DRM یا امنیت پروژه نمی‌کنم؛ همهٔ آن موارد در وضعیت <strong>تأییدنشده</strong> است.</p>
+<hr>
+<h2 id="۱-بررسی‌هایی-که-واقعا-انجام-شد-شواهد" dir="auto">۱. بررسی‌هایی که واقعاً انجام شد (شواهد)</h2>
+<p dir="auto">چون <code dir="ltr">web_search</code> خراب بود، مستقیماً APIهای عمومی را با <code dir="ltr">web_fetch</code> صدا زدم تا ببینم پروژه نسخهٔ عمومی/قابل‌دسترس دارد یا نه:</p>
+<div class="table-wrap" dir="rtl"><table dir="rtl"><thead><tr>
+<th dir="auto">درخواست</th>
+<th dir="auto">نتیجهٔ واقعی</th>
+</tr>
+</thead><tbody><tr>
+<td dir="auto"><code dir="ltr">api.github.com/search/repositories?q=&quot;مهدیار تراز&quot;</code></td>
+<td dir="auto"><code dir="ltr">total_count: 0</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">api.github.com/search/repositories?q=mahdiyar+taraz</code></td>
+<td dir="auto"><code dir="ltr">total_count: 0</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">api.github.com/search/repositories?q=taraz+reader+in:name</code></td>
+<td dir="auto"><code dir="ltr">total_count: 0</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">api.github.com/search/repositories?q=mahdiyar+in:name</code></td>
+<td dir="auto"><code dir="ltr">total_count: 311</code> — ۱۰ نتیجهٔ اول همه مخزن‌های شخصی/خالی بودند (بدون زبان، بدون توصیف مرتبط، عمدتاً ۰ بایت)؛ هیچ‌کدام مرتبط با پلتفرم کتاب/لایسنس/DRM نبود</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">github.com/search?q=مهدیار+تراز</code> (HTML)</td>
+<td dir="auto"><code dir="ltr">HTTP 200</code> ولی نتایج پشت ورود/محدودیت</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">html.duckduckgo.com</code></td>
+<td dir="auto">چالش ضدربات (کپچا)</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">bing.com/search</code></td>
+<td dir="auto">نتایج بی‌ربط انگلیسی (تفسیر غلط کوئری فارسی)</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>نتیجه‌گیری مستند:</strong> هیچ مخزن عمومی با این نام پیدا نشد. پروژه تقریباً به‌احتمال زیاد <strong>محلی یا خصوصی</strong> است و بدون محتوای آن، ممیزی ممکن نیست.</p>
+<p dir="auto"><strong>انطباق با محدودیت‌ها:</strong> در این نشست هیچ فایلی خوانده، ایجاد، تغییر، حذف یا نصب نشد. تنها عملیات انجام‌شده، درخواست‌های HTTP فقط‌خواندنی (GET) به GitHub API و موتورهای جست‌وجو بود.</p>
+<hr>
+<h2 id="۲-سه-راه-برای-انجام-ممیزی-واقعی" dir="auto">۲. سه راه برای انجام ممیزی واقعی</h2>
+<h3 id="گزینه-الف-مخزن-عمومی-بدهید-سریع‌ترین" dir="auto">گزینهٔ الف — مخزن عمومی بدهید (سریع‌ترین)</h3>
+<p dir="auto">اگر پروژه روی GitHub/GitLab عمومی است، URL آن را بدهید؛ من می‌توانم با <code dir="ltr">web_fetch</code> روی <code dir="ltr">api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code> درخت فایل‌ها، <code dir="ltr">package.json</code>، اسکیما و کدها را بخوانم و گزارش کامل ۱۱ بندی بنویسم. (هشدار: قبل از عمومی‌کردن، بخش ۵ همین گزارش را بخوانید.)</p>
+<h3 id="گزینه-ب-خروجی‌های-فقط‌خواندنی-را-پیست-کنید" dir="auto">گزینهٔ ب — خروجی‌های فقط‌خواندنی را پیست کنید</h3>
+<p dir="auto">دستورهای زیر را خودتان اجرا و خروجی را (پس از حذف مقادیر محرمانه) برای من بفرستید. همه فقط‌خواندنی‌اند:</p>
+<div class="code-block-wrapper" dir="ltr"><div class="code-block-header"><span class="code-block-lang">powershell</span><button type="button" class="code-copy-btn" data-code="# 1) درخت پروژه (به‌جز پوشه‌های سنگین)
+Get-ChildItem -Recurse -Force -File |
+  Where-Object { $_.FullName -notmatch &#39;\\(node_modules|\.git|dist|build|\.next|coverage|venv|__pycache__)\\&#39; } |
+  ForEach-Object { $_.FullName.Substring((Get-Location).Path.Length + 1) } | Sort-Object
+
+# 2) نسخه‌ها و ابزارها
+node -v; npm -v; python --version; git --version; docker --version
+
+# 3) فایل‌های پیکربندی و وابستگی‌ها (فقط نام‌ها)
+Get-ChildItem -Recurse -Force -Include package.json,package-lock.json,pnpm-lock.yaml,yarn.lock,tsconfig*.json,next.config.*,vite.config.*,docker-compose*.yml,Dockerfile,*.prisma,.env.example,requirements.txt,pyproject.toml -File |
+  Where-Object { $_.FullName -notmatch &#39;\\node_modules\\&#39; } | ForEach-Object { $_.FullName }
+
+# 4) فقط «نام» متغیرهای .env (نه مقادیر!)
+Get-Content .env -ErrorAction SilentlyContinue | ForEach-Object { ($_ -split &#39;=&#39;)[0] }
+Get-Content .env.example -ErrorAction SilentlyContinue
+
+# 5) تاریخچهٔ گیت (بدون محتوای حساس)
+git log --oneline -20; git status --short; git remote -v" title="Copy code" aria-label="Copy code"><svg class="copy-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><polyline points="20 6 9 17 4 12"></polyline></svg></button></div><pre dir="ltr"><code class="hljs language-powershell"><span class="hljs-comment"># 1) درخت پروژه (به‌جز پوشه‌های سنگین)</span>
+Get-ChildItem -Recurse -Force -File |
+  Where-Object { <span class="hljs-variable">$_</span>.FullName -notmatch <span class="hljs-string">&#x27;\\(node_modules|\.git|dist|build|\.next|coverage|venv|__pycache__)\\&#x27;</span> } |
+  ForEach-Object { <span class="hljs-variable">$_</span>.FullName.Substring((Get-Location).Path.Length + <span class="hljs-number">1</span>) } | Sort-Object
+
+<span class="hljs-comment"># 2) نسخه‌ها و ابزارها</span>
+node -v; npm -v; python --version; git --version; docker --version
+
+<span class="hljs-comment"># 3) فایل‌های پیکربندی و وابستگی‌ها (فقط نام‌ها)</span>
+Get-ChildItem -Recurse -Force -Include package.json,<span class="hljs-keyword">package</span>-lock.json,pnpm-lock.yaml,yarn.lock,tsconfig*.json,next.config.*,vite.config.*,docker-compose*.yml,Dockerfile,*.prisma,.env.example,requirements.txt,pyproject.toml -File |
+  Where-Object { <span class="hljs-variable">$_</span>.FullName -notmatch <span class="hljs-string">&#x27;\\node_modules\\&#x27;</span> } | ForEach-Object { <span class="hljs-variable">$_</span>.FullName }
+
+<span class="hljs-comment"># 4) فقط «نام» متغیرهای .env (نه مقادیر!)</span>
+Get-Content .env -ErrorAction SilentlyContinue | ForEach-Object { (<span class="hljs-variable">$_</span> -<span class="hljs-keyword">split</span> <span class="hljs-string">&#x27;=&#x27;</span>)[<span class="hljs-number">0</span>] }
+Get-Content .env.example -ErrorAction SilentlyContinue
+
+<span class="hljs-comment"># 5) تاریخچهٔ گیت (بدون محتوای حساس)</span>
+git <span class="hljs-keyword">log</span> --oneline -<span class="hljs-number">20</span>; git status --short; git remote -v</code></pre></div><h3 id="گزینه-ج-اجرای-این-ممیزی-در-محیطی-که-دسترسی-شل-دارد" dir="auto">گزینهٔ ج — اجرای این ممیزی در محیطی که دسترسی شل دارد</h3>
+<p dir="auto">این تسک را در یک نشست/ایجنت با ابزار پوسته (workspace/CLI) اجرا کنید. پرامپت شما درست است و همان‌جا قابل انجام است.</p>
+<hr>
+<h2 id="۳-آنچه-برای-هر-بند-گزارش-لازم-است-نقشه-شواهد" dir="auto">۳. آنچه برای هر بند گزارش لازم است (نقشهٔ شواهد)</h2>
+<p dir="auto">این جدول را وقتی به محتوا دسترسی پیدا کردیم پر می‌کنیم — الان همه‌اش <strong>تأییدنشده</strong> است:</p>
+<div class="table-wrap" dir="rtl"><table dir="rtl"><thead><tr>
+<th dir="auto">بند درخواست شما</th>
+<th dir="auto">فایل/شاهد لازم</th>
+</tr>
+</thead><tbody><tr>
+<td dir="auto">۱. ساختار پروژه</td>
+<td dir="auto">خروجی درخت + <code dir="ltr">ls -la</code>؛ وجود <code dir="ltr">apps/</code>, <code dir="ltr">packages/</code> (monorepo؟)</td>
+</tr>
+<tr>
+<td dir="auto">۲. تکنولوژی و نسخه‌ها</td>
+<td dir="auto"><code dir="ltr">package.json</code>, lockfileها، <code dir="ltr">.nvmrc</code>, <code dir="ltr">go.mod</code>/<code dir="ltr">requirements.txt</code>, <code dir="ltr">Dockerfile</code></td>
+</tr>
+<tr>
+<td dir="auto">۳. وضعیت Backend/Frontend/DB</td>
+<td dir="auto"><code dir="ltr">src/</code> یا <code dir="ltr">apps/api</code>, <code dir="ltr">apps/web</code>, <code dir="ltr">prisma/schema.prisma</code>, <code dir="ltr">migrations/</code>, <code dir="ltr">docker-compose.yml</code></td>
+</tr>
+<tr>
+<td dir="auto">۴. APIها و مسیرها</td>
+<td dir="auto">فایل‌های router/controller، <code dir="ltr">openapi.yaml</code>/Swagger، قراردادهای tRPC، <code dir="ltr">route.ts</code>ها</td>
+</tr>
+<tr>
+<td dir="auto">۵. کاربران/احراز هویت/نقش‌ها</td>
+<td dir="auto">مدل‌های User/Role/Permission در اسکیما، middleware/auth، تنظیمات JWT/Session/OAuth</td>
+</tr>
+<tr>
+<td dir="auto">۶. سفارش/پرداخت/زرین‌پال/لایسنس</td>
+<td dir="auto"><code dir="ltr">Order</code>, <code dir="ltr">Payment</code>, <code dir="ltr">License</code> در اسکیما؛ سرویس payment gateway؛ امضای لایسنس (کلید عمومی/خصوصی)؛ callback و verify</td>
+</tr>
+<tr>
+<td dir="auto">۷. Reader/DRM/دستگاه/آفلاین</td>
+<td dir="auto">کد خواننده (وب/دسکتاپ/موبایل)، ماژول‌های device-binding، رمزنگاری فایل کتاب، لایهٔ offline/sync</td>
+</tr>
+<tr>
+<td dir="auto">۸. وابستگی‌ها و پیکربندی</td>
+<td dir="auto">lockfile، <code dir="ltr">tsconfig</code>, <code dir="ltr">.eslintrc</code>, CI workflows، <code dir="ltr">docker-compose</code>, <code dir="ltr">.env.example</code></td>
+</tr>
+<tr>
+<td dir="auto">۹. تست‌ها</td>
+<td dir="auto">فهرست <code dir="ltr">*.test.ts</code>/<code dir="ltr">*.spec.ts</code>، <code dir="ltr">jest.config</code>, <code dir="ltr">vitest.config</code>, <code dir="ltr">playwright.config</code>, خروجی <code dir="ltr">vitest run --reporter=...</code></td>
+</tr>
+<tr>
+<td dir="auto">۱۰. امنیت و نقص‌ها</td>
+<td dir="auto">middlewareها، کنترل دسترسی مسیرها، اعتبارسنجی ورودی، rate limit، CORS، هدرها، مدیریت خطا</td>
+</tr>
+<tr>
+<td dir="auto">۱۱. فایل‌های حساس</td>
+<td dir="auto"><code dir="ltr">.env*</code>, <code dir="ltr">*.pem</code>, <code dir="ltr">*.key</code>, <code dir="ltr">*.p12</code>, keystore، <code dir="ltr">serviceAccount*.json</code>، backup/dump، <code dir="ltr">.git/config</code></td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>برای بررسی عمیق‌تر، این فایل‌ها بیشترین ارزش را دارند:</strong>
+<code dir="ltr">package.json</code> (ریشه و همهٔ workspaceها) • <code dir="ltr">prisma/schema.prisma</code> (یا معادل SQL/Mongoose) • <code dir="ltr">docker-compose.yml</code> • <code dir="ltr">.env.example</code> • <code dir="ltr">next.config.*</code> / <code dir="ltr">vite.config.*</code> • فایل‌های router و auth middleware • سرویس زرین‌پال (request/verify/callback) • ماژول صدور لایسنس • ماژول reader و DRM • <code dir="ltr">playwright/vitest/jest</code> config • <code dir="ltr">.github/workflows/*</code> • <code dir="ltr">README.md</code> و هر <code dir="ltr">docs/</code>.</p>
+<hr>
+<h2 id="۴-فایل‌های-حساس-قبل-از-اشتراک‌گذاری-هر-محتوایی" dir="auto">۴. فایل‌های حساس — قبل از اشتراک‌گذاری هر محتوایی</h2>
+<p dir="auto">این‌ها را <strong>نه</strong> در گزارش و نه در چت/PR عمومی قرار ندهید:</p>
+<ul dir="ltr">
+<li dir="auto"><code dir="ltr">.env</code>, <code dir="ltr">.env.local</code>, <code dir="ltr">.env.production</code> و هر فایل env واقعی (فقط <strong>نام کلیدها</strong> را به اشتراک بگذارید، نه مقدار)</li>
+<li dir="auto">کلیدهای امضای لایسنس: <code dir="ltr">*.pem</code>, <code dir="ltr">*.key</code>, <code dir="ltr">*.p12</code>, <code dir="ltr">*.jks</code>, Android <code dir="ltr">keystore</code>, Apple cert/profile</li>
+<li dir="auto"><code dir="ltr">serviceAccount*.json</code>, <code dir="ltr">credentials.json</code>, <code dir="ltr">.aws/credentials</code>, <code dir="ltr">gcs-key.json</code></li>
+<li dir="auto"><code dir="ltr">ZARINPAL_MERCHANT_ID</code> و <code dir="ltr">ZARINPAL_*_KEY</code> (نیمه‌محرمانه — افشای merchant ID و callback URL ریسک دارد)</li>
+<li dir="auto"><code dir="ltr">JWT_SECRET</code>, <code dir="ltr">SESSION_SECRET</code>, <code dir="ltr">ENCRYPTION_KEY</code>, کلیدهای DRM، کلیدهای امضای توکن دستگاه</li>
+<li dir="auto">رشتهٔ اتصال دیتابیس با رمز (<code dir="ltr">DATABASE_URL</code>), <code dir="ltr">REDIS_URL</code></li>
+<li dir="auto">کلیدهای OTP/SMS، ایمیل (SMTP)، درگاه پیامک</li>
+<li dir="auto"><code dir="ltr">.git/config</code> اگر remote آن <code dir="ltr">user:token@...</code> دارد + تاریخچهٔ گیت که ممکن است سکرت کامیت‌شده داشته باشد (<code dir="ltr">git log -p</code> را بدون بررسی ندهید)</li>
+<li dir="auto">دیتابیس dump، backup، <code dir="ltr">*.sqlite</code>, <code dir="ltr">*.db</code>، فایل خروجی CSV کاربران، لاگ‌های حاوی PII/توکن</li>
+<li dir="auto">کوکی/سشن/توکن واقعی کاربران و هر داده شخصی</li>
+</ul>
+<p dir="auto">قبل از پیست‌کردن خروجی‌ها: مقادیر را با <code dir="ltr">***</code> جایگزین کنید و فقط <strong>کلید</strong> و <strong>طول</strong> مقدار را نگه دارید.</p>
+<hr>
+<h2 id="۵-وضعیت-نهایی-همه-بندهای-درخواستی" dir="auto">۵. وضعیت نهایی همهٔ بندهای درخواستی</h2>
+<p dir="auto">هیچ‌کدام از بندهای ۱ تا ۱۱ قابل ارزیابی نبود. وضعیت صریح:</p>
+<div class="table-wrap" dir="rtl"><table dir="rtl"><thead><tr>
+<th dir="auto">بند</th>
+<th dir="auto">وضعیت</th>
+</tr>
+</thead><tbody><tr>
+<td dir="auto">۱. ساختار پروژه</td>
+<td dir="auto">تأییدنشده (بدون دسترسی)</td>
+</tr>
+<tr>
+<td dir="auto">۲. تکنولوژی/نسخه‌ها</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۳. Backend/Frontend/DB</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۴. APIها</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۵. کاربران/احراز هویت/نقش‌ها</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۶. سفارش/پرداخت/زرین‌پال/لایسنس</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۷. Reader/DRM/دستگاه/Offline</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۸. وابستگی‌ها/پیکربندی</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۹. تست‌ها</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۱۰. امنیت/نقص‌ها</td>
+<td dir="auto">تأییدنشده</td>
+</tr>
+<tr>
+<td dir="auto">۱۱. فایل‌های حساس</td>
+<td dir="auto">فهرست عمومی بالا ارائه شد؛ نمونه‌های واقعی پروژه تأییدنشده</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>مورد تأییدشدهٔ این نشست (تنها واقعیت):</strong> پروژه با نام «مهدیار تراز» در GitHub عمومی نیست (۳ جست‌وجوی API با نتیجهٔ ۰) و ابزار جست‌وجوی وب در این نشست خطای ۴۰۴ می‌دهد.</p>
+<hr>
+<p dir="auto">اگر یکی از سه گزینهٔ بخش ۲ را فراهم کنید (لینک مخزن عمومی، یا خروجی درخت + <code dir="ltr">package.json</code> + اسکیما + <code dir="ltr">.env.example</code> با مقادیر حذف‌شده)، همان لحظه گزارش کامل ۱۱ بندی با ارجاع دقیق به مسیر فایل‌ها و تفکیک «موجود / ناقص / غایب / تأییدنشده» را ارائه می‌کنم. تا آن زمان، هر ادعایی دربارهٔ معماری یا امنیت این پروژه حدس خواهد بود و آن را نمی‌نویسم.</p>
+
+</body>
+</html>
