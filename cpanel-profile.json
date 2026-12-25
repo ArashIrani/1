@@ -1,0 +1,611 @@
+{
+    "schema": "arashirani-cpanel-audit/v3",
+    "domain": "arashirani.ir",
+    "timestamp": "2026-12-24T14:05:53Z",
+    "provider": "unspecified",
+    "planName": "unspecified",
+    "expertName": "یاسر شافعی زاده",
+    "readinessStatus": "ready_with_warnings",
+    "diagnosticsSummary": {
+        "critical": 0,
+        "warnings": 12,
+        "verifiedOptimal": 3
+    },
+    "progress": {
+        "answered": 41,
+        "total": 42,
+        "percent": 98
+    },
+    "questions": [
+        {
+            "id": "q01",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "OS / WebServer",
+            "status": "CloudLinux",
+            "detail": null
+        },
+        {
+            "id": "q02",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "LiteSpeed / Cache",
+            "status": "LiteSpeed Enterprise + LSCache",
+            "detail": null,
+            "subItems": {
+                "webserver": {
+                    "id": "webserver",
+                    "label": "وب‌سرور اصلی",
+                    "status": "",
+                    "value": "6.3.8"
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q02",
+                "message": "مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q03",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "CPU Speed",
+            "status": "۱۰۰٪ (۱ هسته)",
+            "detail": null
+        },
+        {
+            "id": "q04",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "PMEM / RAM",
+            "status": "pending",
+            "detail": null,
+            "subItems": {
+                "pmem": {
+                    "id": "pmem",
+                    "label": "رم فیزیکی",
+                    "status": "۲GB",
+                    "value": ""
+                },
+                "vmem": {
+                    "id": "vmem",
+                    "label": "رم مجازی",
+                    "status": "۴GB+",
+                    "value": ""
+                },
+                "oom_behavior": {
+                    "id": "oom_behavior",
+                    "label": "رفتار هنگام پر شدن رم",
+                    "status": "خطای 503/508",
+                    "value": ""
+                }
+            }
+        },
+        {
+            "id": "q05",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "NPROC / EP",
+            "status": "EP ۳۰+ / NPROC ۱۰۰+",
+            "detail": null,
+            "subItems": {
+                "ep": {
+                    "id": "ep",
+                    "label": "ورودی همزمان",
+                    "status": "۳۰+",
+                    "value": "200"
+                },
+                "nproc": {
+                    "id": "nproc",
+                    "label": "پردازش همزمان",
+                    "status": "۱۰۰+",
+                    "value": "220"
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q05",
+                "message": "مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q06",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "I/O / IOPS",
+            "status": "NVMe ۵۰+ MB/s",
+            "detail": null,
+            "subItems": {
+                "io_speed": {
+                    "id": "io_speed",
+                    "label": "سرعت دیسک",
+                    "status": "۵۰+ MB/s",
+                    "value": "50"
+                },
+                "iops": {
+                    "id": "iops",
+                    "label": "عملیات دیسک در ثانیه",
+                    "status": "۴۰۹۶+",
+                    "value": "4099"
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q06",
+                "message": "مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q07",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "Execution Time",
+            "status": "۳۰۰ ثانیه یا بیشتر",
+            "detail": null
+        },
+        {
+            "id": "q08",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "Resource Usage",
+            "status": "فعال است",
+            "detail": null
+        },
+        {
+            "id": "q09",
+            "step": 1,
+            "category": "هسته سرور و منابع (LVE)",
+            "code": "AUP / Fair Use",
+            "status": "مجاز برای پردازش وب/API",
+            "detail": null
+        },
+        {
+            "id": "q10",
+            "step": 2,
+            "category": "محیط Node.js و Python",
+            "code": "Node.js / NVM",
+            "status": "فعال است (LTS 20/22)",
+            "detail": null
+        },
+        {
+            "id": "q11",
+            "step": 2,
+            "category": "محیط Node.js و Python",
+            "code": "Passenger / Auto-Restart",
+            "status": "فعال است (Auto-Restart)",
+            "detail": null
+        },
+        {
+            "id": "q12",
+            "step": 2,
+            "category": "محیط Node.js و Python",
+            "code": "Domain / Reverse Proxy",
+            "status": "اتوماتیک با Passenger",
+            "detail": null
+        },
+        {
+            "id": "q13",
+            "step": 2,
+            "category": "محیط Node.js و Python",
+            "code": "Python App",
+            "status": "فعال است (3.10 - 3.12)",
+            "detail": null,
+            "subItems": {
+                "python_versions": {
+                    "id": "python_versions",
+                    "label": "نسخه‌های Python",
+                    "status": "فعال (3.10+)",
+                    "value": "3.12"
+                },
+                "pip_venv": {
+                    "id": "pip_venv",
+                    "label": "محیط مجازی و pip",
+                    "status": "فعال",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q13",
+                "message": "مقدار زیرمجموعهٔ «محیط مجازی و pip» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q14",
+            "step": 2,
+            "category": "محیط Node.js و Python",
+            "code": "Background Worker",
+            "status": "مجاز است (پایدار)",
+            "detail": null
+        },
+        {
+            "id": "q15",
+            "step": 2,
+            "category": "محیط Node.js و Python",
+            "code": "Env Variables",
+            "status": "فعال است (UI و .env)",
+            "detail": null
+        },
+        {
+            "id": "q16",
+            "step": 3,
+            "category": "زبان PHP و رمزنگاری",
+            "code": "PHP Selector",
+            "status": "فعال است (PHP 8.1 - 8.4)",
+            "detail": null
+        },
+        {
+            "id": "q17",
+            "step": 3,
+            "category": "زبان PHP و رمزنگاری",
+            "code": "PHP INI Limits",
+            "status": "باز است (memory >= 512M)",
+            "detail": null
+        },
+        {
+            "id": "q18",
+            "step": 3,
+            "category": "زبان PHP و رمزنگاری",
+            "code": "PHP Extensions",
+            "status": "از PHP Selector قابل تیک است",
+            "detail": null
+        },
+        {
+            "id": "q19",
+            "step": 3,
+            "category": "زبان PHP و رمزنگاری",
+            "code": "OpenSSL / Sodium",
+            "status": "فقط OpenSSL فعال است",
+            "detail": null,
+            "subItems": {
+                "openssl": {
+                    "id": "openssl",
+                    "label": "کتابخانه OpenSSL",
+                    "status": "فعال",
+                    "value": "3.5.10"
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q19",
+                "message": "مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q20",
+            "step": 3,
+            "category": "زبان PHP و رمزنگاری",
+            "code": "GD / Imagick / PDF",
+            "status": "GD و Imagick فعال است",
+            "detail": null,
+            "subItems": {
+                "gd": {
+                    "id": "gd",
+                    "label": "افزونه تصویر GD",
+                    "status": "فعال",
+                    "value": ""
+                },
+                "imagick": {
+                    "id": "imagick",
+                    "label": "افزونه Imagick",
+                    "status": "فعال",
+                    "value": ""
+                },
+                "pdf_tools": {
+                    "id": "pdf_tools",
+                    "label": "ابزارهای تولید PDF",
+                    "status": "نصب است",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q20",
+                "message": "مقدار زیرمجموعهٔ «افزونه تصویر GD» وارد نشده است؛ مقدار زیرمجموعهٔ «افزونه Imagick» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q21",
+            "step": 4,
+            "category": "دسترسی SSH و Cron",
+            "code": "SSH / Terminal",
+            "status": "فعال است (Jailed SSH)",
+            "detail": null
+        },
+        {
+            "id": "q22",
+            "step": 4,
+            "category": "دسترسی SSH و Cron",
+            "code": "CLI Tools",
+            "status": "همه ابزارهای اصلی نصب است",
+            "detail": null,
+            "subItems": {
+                "git": {
+                    "id": "git",
+                    "label": "کنترل نسخه Git",
+                    "status": "فعال",
+                    "value": ""
+                },
+                "composer": {
+                    "id": "composer",
+                    "label": "مدیر بسته Composer",
+                    "status": "فعال",
+                    "value": ""
+                },
+                "npm_yarn": {
+                    "id": "npm_yarn",
+                    "label": "ابزارهای Node CLI",
+                    "status": "همه فعال",
+                    "value": ""
+                },
+                "archive_net": {
+                    "id": "archive_net",
+                    "label": "ابزارهای دانلود و آرشیو",
+                    "status": "فعال",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q22",
+                "message": "مقدار زیرمجموعهٔ «کنترل نسخه Git» وارد نشده است؛ مقدار زیرمجموعهٔ «مدیر بسته Composer» وارد نشده است؛ مقدار زیرمجموعهٔ «ابزارهای Node CLI» وارد نشده است؛ مقدار زیرمجموعهٔ «ابزارهای دانلود و آرشیو» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q23",
+            "step": 4,
+            "category": "دسترسی SSH و Cron",
+            "code": "Build in SSH",
+            "status": "منابع کافی دارد (موفق)",
+            "detail": null
+        },
+        {
+            "id": "q24",
+            "step": 4,
+            "category": "دسترسی SSH و Cron",
+            "code": "Cron Job",
+            "status": "فعال (هر ۱ دقیقه)",
+            "detail": null
+        },
+        {
+            "id": "q25",
+            "step": 5,
+            "category": "دیتابیس و کش",
+            "code": "MySQL / MariaDB",
+            "status": "MariaDB 10.6 / 10.11+",
+            "detail": null
+        },
+        {
+            "id": "q26",
+            "step": 5,
+            "category": "دیتابیس و کش",
+            "code": "PostgreSQL",
+            "status": "فعال است (در cPanel)",
+            "detail": null
+        },
+        {
+            "id": "q27",
+            "step": 5,
+            "category": "دیتابیس و کش",
+            "code": "DB Quotas / Conn",
+            "status": "اتصال ۳۰+ / دیتابیس نامحدود",
+            "detail": null
+        },
+        {
+            "id": "q28",
+            "step": 5,
+            "category": "دیتابیس و کش",
+            "code": "Remote DB",
+            "status": "فعال است (با ثبت IP)",
+            "detail": null
+        },
+        {
+            "id": "q29",
+            "step": 5,
+            "category": "دیتابیس و کش",
+            "code": "Redis / Memcached",
+            "status": "Redis فعال (سوکت اختصاصی)",
+            "detail": null,
+            "subItems": {
+                "redis": {
+                    "id": "redis",
+                    "label": "کش Redis",
+                    "status": "فعال",
+                    "value": ""
+                },
+                "memcached": {
+                    "id": "memcached",
+                    "label": "کش Memcached",
+                    "status": "با تیکت",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q29",
+                "message": "مقدار زیرمجموعهٔ «کش Redis» وارد نشده است؛ مقدار زیرمجموعهٔ «کش Memcached» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q30",
+            "step": 6,
+            "category": "شبکه، API و فایروال",
+            "code": "WebSocket / SSE",
+            "status": "با محدودیت تایم‌اوت",
+            "detail": null,
+            "subItems": {
+                "websocket": {
+                    "id": "websocket",
+                    "label": "اتصال دوطرفه",
+                    "status": "با محدودیت",
+                    "value": ""
+                },
+                "sse": {
+                    "id": "sse",
+                    "label": "استریم رویداد",
+                    "status": "با محدودیت",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "نیاز به تنظیم تایم‌اوت وب‌سوکت",
+                "message": "حتماً بازه قطع ارتباط (Idle Timeout) را برای اتصال‌های طولانی استریم بررسی و تنظیم کنید."
+            }
+        },
+        {
+            "id": "q31",
+            "step": 6,
+            "category": "شبکه، API و فایروال",
+            "code": "Outbound HTTPS",
+            "status": "کاملاً باز است",
+            "detail": null
+        },
+        {
+            "id": "q32",
+            "step": 6,
+            "category": "شبکه، API و فایروال",
+            "code": "Firewall / Rate Limit",
+            "status": "بدون محدودیت خاص",
+            "detail": null
+        },
+        {
+            "id": "q33",
+            "step": 6,
+            "category": "شبکه، API و فایروال",
+            "code": "ModSecurity",
+            "status": "قابل مدیریت در cPanel",
+            "detail": null
+        },
+        {
+            "id": "q34",
+            "step": 6,
+            "category": "شبکه، API و فایروال",
+            "code": "Cloudflare / IP",
+            "status": "کاملاً سازگار (mod_remoteip)",
+            "detail": null
+        },
+        {
+            "id": "q35",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "Disk / Inodes",
+            "status": "Inode ۲۵۰ هزار+ / نامحدود",
+            "detail": null,
+            "subItems": {
+                "disk_quota": {
+                    "id": "disk_quota",
+                    "label": "فضای دیسک",
+                    "status": "NVMe کافی",
+                    "value": ""
+                },
+                "inodes": {
+                    "id": "inodes",
+                    "label": "سقف فایل‌ها و پوشه‌ها",
+                    "status": "۲۵۰ هزار+",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q35",
+                "message": "مقدار زیرمجموعهٔ «فضای دیسک» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q36",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "Outside public_html",
+            "status": "بله، کاملاً مجاز است",
+            "detail": null
+        },
+        {
+            "id": "q37",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "File R/W Limits",
+            "status": "بدون محدودیت (مجاز)",
+            "detail": null
+        },
+        {
+            "id": "q38",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "AutoSSL / Certs",
+            "status": "AutoSSL + گواهی دلخواه فعال",
+            "detail": null,
+            "subItems": {
+                "autossl": {
+                    "id": "autossl",
+                    "label": "گواهی خودکار",
+                    "status": "فعال",
+                    "value": ""
+                },
+                "custom_ssl": {
+                    "id": "custom_ssl",
+                    "label": "گواهی دلخواه",
+                    "status": "فعال",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q38",
+                "message": "مقدار زیرمجموعهٔ «گواهی خودکار» وارد نشده است؛ مقدار زیرمجموعهٔ «گواهی دلخواه» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q39",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "Security Headers",
+            "status": "کاملاً مجاز در .htaccess",
+            "detail": null
+        },
+        {
+            "id": "q40",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "SMTP / Mail",
+            "status": "SMTP فعال (۱۰۰+ در ساعت)",
+            "detail": null,
+            "subItems": {
+                "smtp": {
+                    "id": "smtp",
+                    "label": "ارسال SMTP و سقف ساعتی",
+                    "status": "محدود",
+                    "value": "100"
+                },
+                "php_mail": {
+                    "id": "php_mail",
+                    "label": "تابع mail() در PHP",
+                    "status": "فعال",
+                    "value": ""
+                }
+            },
+            "alert": {
+                "level": "warning",
+                "title": "پاسخ ناقص در Q40",
+                "message": "مقدار زیرمجموعهٔ «تابع mail() در PHP» وارد نشده است؛ مقدار دقیق یا یادداشت فنی (detail) این شاخص خالی است"
+            }
+        },
+        {
+            "id": "q41",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "Backup / Restore",
+            "status": "روزانه (JetBackup با ریستور کامل)",
+            "detail": null
+        },
+        {
+            "id": "q42",
+            "step": 7,
+            "category": "فضا، ایمیل و امنیت SSL",
+            "code": "Instant Upgrade",
+            "status": "بله، آنی و بدون تغییر IP",
+            "detail": null
+        }
+    ]
+}
